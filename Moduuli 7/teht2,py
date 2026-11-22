@@ -1,0 +1,21 @@
+nimet = set()
+
+while True:
+    nimi = input("Anna nimi listaan: ")
+
+    if nimi == "":
+        break
+
+    if nimi in nimet:
+        print("Nimi on jo syötetty listaan.")
+    else: 
+        print("Anna uusi nimi listaan: ")
+        nimet.add(nimi)
+
+    print("\nListaan lisätyt nimet: ")
+    for nimi in nimet:
+        print(nimi)
+        
+
+
+
