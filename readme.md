@@ -34,3 +34,8 @@ rästiin jääneet tehtävät samalla kun seuraavan moduulin, Kiitos Heidi!
 ## Moduuli 7 ##
 
 Pitkästä aikaa tuntui että tajuin kaiken mitä luennolla puhuttiin, hyvä fiilis epätoivoisten viikkojen jälkeen.
+
+ ## KERTAUS ##
+
+ Olen opiskellut youtube videoiden avulla itsenäisesti ja pikku hiljaa alan ymmärtää jutun juurta. Funktiot ja sanakirjat ovat 
+ jopa mukavia tehtäviä, mutta opiskeltavaa riittää vielä tähän viimeiseen viikkoon. Kaikkia tehtäviä en kerennyt tehdä, mutta nämä mitkä tein oli mukavia! 
